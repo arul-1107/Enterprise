@@ -1,0 +1,19 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+
+h1 {
+    color: #38bdf8;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #22c55e;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
